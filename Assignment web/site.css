@@ -57,6 +57,11 @@ body {
     font-size: 25px;
     color: red;
 }
+.music {
+    background: linear-gradient(rgba(0, 0, 0, 0.35), rgba(0, 0, 0, 0.35)),
+        url("satranga.jpeg") center / cover no-repeat;
+    cursor: pointer;
+}
 .music h3,
 .image h3,
 .video h3 {
@@ -68,6 +73,10 @@ body {
 }
 .music audio {
     width: 90%;
+}
+.music h3,
+.music audio {
+    z-index: 1;
 }
 .image img{
     width: 100%;
