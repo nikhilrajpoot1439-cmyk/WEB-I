@@ -55,15 +55,7 @@
         </div>
 
     </div>
-    <script>
-        const musicBox = document.querySelector('.music');
-        const musicPlayer = musicBox.querySelector('audio');
-
-        musicBox.addEventListener('click', (event) => {
-            if (event.target.closest('audio')) return;
-            musicPlayer.play().catch(() => {});
-        });
-    </script>
+    
 </body>
 
 </html>

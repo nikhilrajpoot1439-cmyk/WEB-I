@@ -1,0 +1,38 @@
+.container{
+    color: blue;
+    background-color: aqua;
+    display: flex;
+    align-items: center;
+    text-align: center  ;
+    justify-content: center;
+    border: 3px solid black;
+    width: 80vw;
+    height: 60vh;
+    font-size: 20px;
+    /* gap: 20px; */
+    font-weight: bold;
+
+}
+.box1,
+.box2,
+.box3{
+    border: 3px solid black;
+    height: 60vh;
+    width: 90vw;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+}
+
+*{
+    /* background-color: blue; */
+    margin: 0;
+    padding: 0;
+}
+
+h1.Hello{
+    color: black;
+    background-color: aqua;
+    text-align: center;
+    justify-content: baseline;
+}
