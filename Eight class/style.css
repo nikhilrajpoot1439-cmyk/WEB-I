@@ -1,0 +1,52 @@
+p.dotted{
+    background-color:aqua;
+    border-style: dotted;
+}
+p.dashed{
+    border-style: dashed;
+}
+p.solid{
+    border-style: solid;
+}
+p.double{
+    border-style: double;
+}
+p.groove{
+    border-style: groove;
+}
+p.ridge{
+    border-style: ridge;
+}
+
+.margin{
+    border: 2px solid black;
+    margin-top: 100px;
+    margin-bottom: 100px;
+    margin-right: 85px;
+    margin-left: 90px;
+
+}
+h1{
+    text-align: center;
+    text-decoration: overline;
+    text-transform: lowercase;
+    letter-spacing: 5px;
+}
+h2{
+    text-align: center;
+    text-decoration: underline ;
+    text-transform: uppercase;
+    letter-spacing: 10px;
+}
+h3{
+    text-align: center;
+    text-decoration: overline;
+    text-transform: capitalize;
+    letter-spacing: 8px;
+}
+h4{
+    text-align: center;
+    text-decoration: line-through;
+    text-transform: capitalize;
+    letter-spacing: 9px;
+}
