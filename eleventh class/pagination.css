@@ -1,0 +1,18 @@
+.page{
+    display: inline-block;
+}
+.page a{
+    color: blue;
+    float: left;
+    padding: 8px 16px;
+    text-transform: none;
+}
+.col{
+    column-count: 3;
+}
+ /* Image Style ::after */
+
+ 
+
+
+
